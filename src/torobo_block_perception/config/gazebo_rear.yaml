@@ -1,0 +1,8 @@
+block_state_live:
+  ros__parameters:
+    rgb_topic: /rear_camera/color/image_raw
+    depth_topic: /rear_camera/depth/image_rect_raw
+    camera_info_topic: /rear_camera/color/camera_info
+    depth_scale_m: 0.001
+    stone_fixed_frame: odom
+    use_sim_time: true

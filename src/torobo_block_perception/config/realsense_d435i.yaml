@@ -1,0 +1,8 @@
+block_state_live:
+  ros__parameters:
+    rgb_topic: /camera/camera/color/image_raw
+    depth_topic: /camera/camera/aligned_depth_to_color/image_raw
+    camera_info_topic: /camera/camera/color/camera_info
+    depth_scale_m: 0.001
+    stone_fixed_frame: odom
+    use_sim_time: false

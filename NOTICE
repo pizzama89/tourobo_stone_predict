@@ -1,0 +1,13 @@
+Torobo Block Perception
+Copyright 2026 RoboPro27 contributors
+
+This repository contains code reorganized from the torobo_sim perception
+workspace. Source code is provided under Apache License 2.0.
+
+The included YOLO TorchScript weight was trained by the project owner and is
+distributed in this repository with the owner's permission. It is not covered
+by the Apache License 2.0 source-code license unless the owner explicitly grants
+that license separately. See MODEL_LICENSE.md.
+
+The optional torobo_sim workspace, field assets, robot description, and castle
+block meshes/textures are maintained separately and are not included here.

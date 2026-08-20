@@ -1,0 +1,56 @@
+block_state_live:
+  ros__parameters:
+    confidence: 0.25
+    inference_hz: 4.0
+    maximum_sync_age: 0.10
+    depth_scale_m: 0.001
+    uncertainty_m: 0.035
+    torch_threads: 4
+
+    occlusion_hold_seconds: 5.0
+    occluder_depth_margin_m: 0.05
+    occluder_ratio: 0.15
+    target_pose_confidence: 0.65
+    target_minimum_stone_center_z_m: 0.055
+
+    stone_tf_timeout_seconds: 0.035
+    stone_exclusion_mode: depth_cluster
+    stone_exclusion_dilation: 7
+    stone_hold_seconds: 2.0
+    stone_lost_uncertainty_m: 0.14
+    stone_fusion_window_seconds: 12.0
+    stone_fusion_maximum_observations: 48
+    stone_minimum_lock_observations: 4
+    stone_minimum_effective_observations: 2.2
+    stone_minimum_stable_observations: 3
+    stone_lock_uncertainty_m: 0.045
+    stone_lock_innovation_m: 0.035
+    stone_lock_yaw_uncertainty_deg: 4.5
+    stone_translation_gate_m: 0.18
+    stone_rotation_gate_deg: 18.0
+    stone_reinitialize_seconds: 8.0
+    stone_relocalization_translation_gate_m: 0.075
+    stone_relocalization_rotation_gate_deg: 12.0
+    stone_minimum_relocalization_anchor_observations: 2
+
+    block_hold_seconds: 5.0
+    block_fusion_window_seconds: 8.0
+    block_fusion_maximum_observations: 32
+    block_minimum_lock_observations: 4
+    block_minimum_effective_observations: 1.7
+    block_minimum_stable_observations: 3
+    block_lock_uncertainty_m: 0.050
+    block_lock_innovation_m: 0.050
+    block_lock_rotation_uncertainty_deg: 12.0
+    block_translation_gate_m: 0.105
+    block_movement_gate_m: 0.120
+    block_cumulative_movement_gate_m: 0.080
+    block_rotation_movement_gate_deg: 35.0
+    block_movement_rotation_consistency_deg: 60.0
+    block_movement_confirmation_observations: 3
+    block_minimum_anchor_purity: 0.35
+    block_minimum_anchor_pose_confidence: 0.30
+    block_maximum_anchor_residual_m: 0.018
+    block_minimum_anchor_points: 80
+    block_duplicate_center_gate_m: 0.19
+    target_block_uncertainty_m: 0.055

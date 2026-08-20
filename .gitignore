@@ -1,0 +1,41 @@
+# ROS / colcon outputs
+build/
+install/
+log/
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+*~
+.DS_Store
+
+# Runtime data and generated evaluations
+recordings/
+results/
+cache/
+*.bag
+*.db3
+*.mcap
+
+# The validated runtime model is intentionally versioned.  Keep unrelated
+# exports out of Git unless they are reviewed and explicitly allowed here.
+src/torobo_block_perception/models/*.pt
+!src/torobo_block_perception/models/yolo26s_blocks_seg_cpu_416.torchscript.pt
+src/torobo_block_perception/models/*.onnx
+
+# Common secret-file mistakes
+.env
+.env.*
+*.pem
+*.key
+**/ghp_*
+**/github_pat_*

@@ -1,0 +1,4 @@
+# ROS, cv_bridge, NumPy, SciPy and OpenCV come from Ubuntu / ROS apt packages.
+# Keeping them out of pip avoids an OpenCV ABI mismatch with cv_bridge.
+--index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0
